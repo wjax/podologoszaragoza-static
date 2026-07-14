@@ -14,6 +14,8 @@ const REMOVALS = [
   [/<script[^>]*>(?:(?!<\/script>)[\s\S])*?var wpcf7(?:_recaptcha)? =[\s\S]*?<\/script>\s*/g, 'cf7 inline settings'],
   [/<script[^>]*www\.google\.com\/recaptcha[^>]*><\/script>\s*/g, 'recaptcha api'],
   [/<link rel='dns-prefetch' href='\/\/www\.google\.com'[^>]*\/>\s*/g, 'google dns-prefetch'],
+  // Intro paragraph of the removed contact form ("or fill in this form...")
+  [/<p style="text-align: center;">O rellena este formulario[^<]*<\/p>/g, 'orphaned form intro'],
   // WordPress head cruft
   [/<link rel="alternate" type="application\/rss\+xml"[^>]*\/>\s*/g, 'rss feed link'],
   [/<link rel="https:\/\/api\.w\.org\/"[^>]*\/>/g, 'wp-json api link'],
