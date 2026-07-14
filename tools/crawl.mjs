@@ -19,7 +19,9 @@ const PAGES = [
 // Saved verbatim (sitemaps must keep absolute URLs).
 const EXTRAS = ['/robots.txt', '/favicon.ico', '/sitemap.xml', '/sitemap-misc.xml', '/sitemap-pt-page-2019-01.xml'];
 
-const OLD_HOST_RE = /https?:\/\/clients\.29qbits\.com\/podofit/g;
+// Previous hosting/domain leftovers still referenced in markup (og:image on the
+// old dev server; fonts and slider assets on the pre-rename domain podofit.es).
+const OLD_HOST_RE = /https?:\/\/(?:clients\.29qbits\.com\/podofit|www\.podofit\.es)/g;
 
 const downloaded = new Set();
 const failures = [];
