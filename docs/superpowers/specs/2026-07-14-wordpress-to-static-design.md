@@ -49,8 +49,10 @@ failed requests and no requests to the old backend.
 
 ## Deployment
 
-- GitHub repo, GitHub Pages serving from repo root (or `/docs`), `CNAME` file
-  containing `www.podologoszaragoza.com`. HTTPS auto-provisioned by GitHub.
+- GitHub repo; GitHub Pages deployed from the `site/` folder via the standard
+  `actions/deploy-pages` workflow (repo root/`docs` publishing would also expose
+  this spec). `CNAME` file in `site/` containing `www.podologoszaragoza.com`.
+  HTTPS auto-provisioned by GitHub.
 
 ### DNS switchover (user's registrar)
 
