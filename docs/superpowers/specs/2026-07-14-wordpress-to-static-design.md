@@ -17,9 +17,14 @@ this repo become the source of truth for future edits.
   cirugia-de-una-encarnada-y-partes-blandas,
   reconstruccion-estetica-de-la-una-distrofica, podologia-infantil,
   aviso-legal, politica-de-cookies.
-- No contact form, no comments, no e-commerce, no external embeds.
-- One dynamic feature: header search box → **will be removed** (10-page site,
-  navigation suffices).
+- No comments, no e-commerce, no external embeds.
+- Theme: Impreza (UpSolution), with WPBakery Page Builder and Slider Revolution —
+  all client-side at render time, work statically.
+- Dynamic feature 1: header search box (`div.w-search.ush_search_1` widget) →
+  **removed** (10-page site, navigation suffices).
+- Dynamic feature 2: Contact Form 7 form on `/contacta/` (posts to the WP REST
+  API, dead after retirement) → **removed; page keeps phone, email and address**
+  (user decision 2026-07-14). CF7 scripts/styles also stripped.
 - Cookie banner is client-side JS → kept as-is.
 
 ## Approach
